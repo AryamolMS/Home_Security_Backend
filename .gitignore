@@ -1,7 +1,7 @@
 firebase_key.json
-mask_detector.model
-yolov8n.pt
-alerts/
+*.json
+.env
 __pycache__/
+alerts/
 dataset/
 dlib-19.22.99-cp310-cp310-win_amd64.whl
